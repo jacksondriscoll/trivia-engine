@@ -1,0 +1,1042 @@
+[
+    {
+        "id": "388372fb-54c5-4d91-9cd1-dd68ddc89fab",
+        "title": "Top 15 in Passing Yards Since 2020",
+        "mode": "ranked_list",
+        "recommended_players": 2,
+        "answers": [
+            "Patrick Mahomes",
+            "Jared Goff",
+            "Josh Allen",
+            "Justin Herbert",
+            "Matt Stafford",
+            "Baker Mayfield",
+            "Joe Burrow",
+            "Kirk Cousins",
+            "Dak Prescott",
+            "Aaron Rodgers",
+            "Derek Carr",
+            "Lamar Jackson",
+            "Tua Tagovailoa",
+            "Jalen Hurts",
+            "Trevor Lawrence"
+        ]
+    },
+    {
+        "id": "515727df-0e99-4b9e-ac4f-3372f8d1a550",
+        "title": "Every NBA Teams All-Time Leading Scorer",
+        "mode": "hint_board",
+        "recommended_players": 2,
+        "sections": [
+            {
+                "name": "NBA Teams",
+                "items": [
+                    {
+                        "hint": "Atlanta Hawks",
+                        "answer": "Dominique Wilkins",
+                        "aliases": [
+                            "Wilkims"
+                        ]
+                    },
+                    {
+                        "hint": "Boston Celtics",
+                        "answer": "John Havlicek",
+                        "aliases": [
+                            "Havlicek"
+                        ]
+                    },
+                    {
+                        "hint": "Brooklyn Nets",
+                        "answer": "Brook Lopez",
+                        "aliases": [
+                            "Lopez"
+                        ]
+                    },
+                    {
+                        "hint": "Charlotte Hornets",
+                        "answer": "Kemba Walker",
+                        "aliases": [
+                            "Walker"
+                        ]
+                    },
+                    {
+                        "hint": "Chicago Bulls",
+                        "answer": "Michael Jordan",
+                        "aliases": [
+                            "Jordan"
+                        ]
+                    },
+                    {
+                        "hint": "Cleveland Cavaliers",
+                        "answer": "LeBron James",
+                        "aliases": [
+                            "James"
+                        ]
+                    },
+                    {
+                        "hint": "Dallas Mavericks",
+                        "answer": "Dirk Nowitzki",
+                        "aliases": [
+                            "Nowitzki"
+                        ]
+                    },
+                    {
+                        "hint": "Denver Nuggets",
+                        "answer": "Alex English",
+                        "aliases": [
+                            "English"
+                        ]
+                    },
+                    {
+                        "hint": "Detroit Pistons",
+                        "answer": "Isiah Thomas",
+                        "aliases": [
+                            "Thomas"
+                        ]
+                    },
+                    {
+                        "hint": "Golden State Warriors",
+                        "answer": "Steph Curry",
+                        "aliases": [
+                            "Curry"
+                        ]
+                    },
+                    {
+                        "hint": "Houston Rockets",
+                        "answer": "Hakeem Olajuwon",
+                        "aliases": [
+                            "Olajuwon"
+                        ]
+                    },
+                    {
+                        "hint": "Indiana Pacers",
+                        "answer": "Reggie Miller",
+                        "aliases": [
+                            "Miller"
+                        ]
+                    },
+                    {
+                        "hint": "Los Angeles Clippers",
+                        "answer": "Randy Smith",
+                        "aliases": [
+                            "Smith"
+                        ]
+                    },
+                    {
+                        "hint": "Los Angeles Lakers",
+                        "answer": "Kobe Bryant",
+                        "aliases": [
+                            "Bryant"
+                        ]
+                    },
+                    {
+                        "hint": "Memphis Grizzlies",
+                        "answer": "Mike Conley",
+                        "aliases": [
+                            "Conley"
+                        ]
+                    },
+                    {
+                        "hint": "Miami Heat",
+                        "answer": "Dwyane Wade",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Milwaukee Bucks",
+                        "answer": "Giannis Antetokounmpo",
+                        "aliases": [
+                            "Antetokounmpo"
+                        ]
+                    },
+                    {
+                        "hint": "Minnesota Timberwolves",
+                        "answer": "Kevin Garnett",
+                        "aliases": [
+                            "Garnett"
+                        ]
+                    },
+                    {
+                        "hint": "New Orleans Pelicans",
+                        "answer": "Anthony Davis",
+                        "aliases": [
+                            "Davis"
+                        ]
+                    },
+                    {
+                        "hint": "New York Knicks",
+                        "answer": "Patrick Ewing",
+                        "aliases": [
+                            "Ewing"
+                        ]
+                    },
+                    {
+                        "hint": "Oklahoma City Thunder",
+                        "answer": "Russell Westbrook",
+                        "aliases": [
+                            "Westbrook"
+                        ]
+                    },
+                    {
+                        "hint": "Orlando Magic",
+                        "answer": "Dwight Howard",
+                        "aliases": [
+                            "Howard"
+                        ]
+                    },
+                    {
+                        "hint": "Philadelphia 76ers",
+                        "answer": "Hal Greer",
+                        "aliases": [
+                            "Greer"
+                        ]
+                    },
+                    {
+                        "hint": "Phoenix Suns",
+                        "answer": "Devin Booker",
+                        "aliases": [
+                            "Booker"
+                        ]
+                    },
+                    {
+                        "hint": "Portland Trail Blazers",
+                        "answer": "Damian Lillard",
+                        "aliases": [
+                            "Lillard"
+                        ]
+                    },
+                    {
+                        "hint": "Sacramento Kings",
+                        "answer": "Oscar Robertson",
+                        "aliases": [
+                            "Robertson"
+                        ]
+                    },
+                    {
+                        "hint": "San Antonio Spurs",
+                        "answer": "Tim Duncan",
+                        "aliases": [
+                            "Duncan"
+                        ]
+                    },
+                    {
+                        "hint": "Toronto Raptors",
+                        "answer": "DeMar DeRozan",
+                        "aliases": [
+                            "DeRozan"
+                        ]
+                    },
+                    {
+                        "hint": "Utah Jazz",
+                        "answer": "Karl Malone",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Washington Wizards",
+                        "answer": "Elvin Hayes",
+                        "aliases": [
+                            "Hayes"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "444c75dc-a981-4e37-925d-6ac4363867ef",
+        "title": "PQLCS Game 3",
+        "mode": "hint_board",
+        "recommended_players": 2,
+        "sections": [
+            {
+                "name": "Years Past",
+                "items": [
+                    {
+                        "hint": "2025 #1",
+                        "answer": "Saquon Barkley",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2025 #2",
+                        "answer": "Lamar Jackson",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2024 #1",
+                        "answer": "Tyreek Hill",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2024 #2",
+                        "answer": "Lamar Jackson",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2023 #1",
+                        "answer": "Patrick Mahomess",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2023 #2",
+                        "answer": "Justin Jefferson",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2022 #1",
+                        "answer": "Tom Brady",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2022 #2",
+                        "answer": "Aaron Donald",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2021 #1",
+                        "answer": "Patrick Mahomes",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2021 #2",
+                        "answer": "Aaron Donald",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2020 #1",
+                        "answer": "Lamar Jackson",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2020 #2",
+                        "answer": "Russell Wilson",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2019 #1",
+                        "answer": "Aaron Donald",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2019 #2",
+                        "answer": "Drew Brees",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2018 #1",
+                        "answer": "Tom Brady",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2018 #2",
+                        "answer": "Antonio Brown",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2017 #1",
+                        "answer": "Tom Brady",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2017 #2",
+                        "answer": "Von Miller",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2016 #1",
+                        "answer": "Cam Newton",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2016 #2",
+                        "answer": "Tom Brady",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2010 All Time #1",
+                        "answer": "Jerry Rice",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2010 All Time #2",
+                        "answer": "Jim Brown",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2010 All Time #3",
+                        "answer": "Lawrence Taylor",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2010 All Time #4",
+                        "answer": "Joe Montana",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "2010 All Time #5",
+                        "answer": "Walter Payton",
+                        "aliases": []
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "400ca3c8-cb14-42d3-91e8-85a1fcea3c7c",
+        "title": "PQLCS Game 4",
+        "mode": "hint_board",
+        "recommended_players": 2,
+        "sections": [
+            {
+                "name": "Custom Hints",
+                "items": [
+                    {
+                        "hint": "NFL:",
+                        "answer": "New England Patriots",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NFL:",
+                        "answer": "Pittsburgh Steelers",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NFL:",
+                        "answer": "San Francisco 49ers",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NFL:",
+                        "answer": "Dallas Cowboys",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NFL:",
+                        "answer": "Kansas City Chiefs",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NFL:",
+                        "answer": "New York Giants",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NFL:",
+                        "answer": "Green Bay Packers",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NFL:",
+                        "answer": "Denver Broncos",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NFL:",
+                        "answer": "Las Vegas Raiders",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NFL:",
+                        "answer": "Washington Commanders",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NBA:",
+                        "answer": "Boston Celtics",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NBA:",
+                        "answer": "Los Angeles Lakers",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NBA:",
+                        "answer": "Golden State Warriors",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NBA:",
+                        "answer": "Chicago Bulls",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NBA:",
+                        "answer": "San Antonio Spurs",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NBA:",
+                        "answer": "Detroit Pistons",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NBA:",
+                        "answer": "Miami Heat",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NBA:",
+                        "answer": "Philadelphia 76ers",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NBA:",
+                        "answer": "New York Knicks",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NHL:",
+                        "answer": "Montreal Canadiens",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NHL:",
+                        "answer": "Toronto Maple Leafs",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NHL:",
+                        "answer": "Detroit Redwings",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NHL:",
+                        "answer": "Boston Bruins",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NHL:",
+                        "answer": "Chicago Blackhawks",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NHL:",
+                        "answer": "Edmonton Oilers",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NHL:",
+                        "answer": "Pittsburgh Penguins",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NHL:",
+                        "answer": "New York Rangers",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NHL:",
+                        "answer": "New York Islanders",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "NHL:",
+                        "answer": "New Jersey Devils",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "New York Yankees",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "St Louis Cardinals",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "Boston Red Sox",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "Athletics",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "Los Angeles Dodgers",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "San Francisco Giants",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "Cincinnatti Reds",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "Pittsburgh Pirates",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "Detroit Tigers",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "Atlanta Braves",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "Chicago Cubs",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "Chicago White Sox",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "Baltimore Orioles",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "MLB:",
+                        "answer": "Minnestota Twins",
+                        "aliases": []
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "e90eab99-0659-465a-94cc-bf6a895336a4",
+        "title": "PQLCS Game 5",
+        "mode": "hint_board",
+        "recommended_players": 2,
+        "sections": [
+            {
+                "name": "NFL Teams",
+                "items": [
+                    {
+                        "hint": "Arizona Cardinals",
+                        "answer": "Larry Fitzgerald",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Atlanta Falcons",
+                        "answer": "Julio Jones",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Baltimore Ravens",
+                        "answer": "Mark Andrews",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Buffalo Bills",
+                        "answer": "Stefon Diggs",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Carolina Panthers",
+                        "answer": "DJ Moore",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Chicago Bears",
+                        "answer": "Allen Robinson",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Cincinnati Bengals",
+                        "answer": "Jamarr Chase",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Cleveland Browns",
+                        "answer": "Jarvis Landry",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Dallas Cowboys",
+                        "answer": "CeeDee Lamb",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Denver Broncos",
+                        "answer": "Courtland Sutton",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Detroit Lions",
+                        "answer": "Amon-Ra St. Brown",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Green Bay Packers",
+                        "answer": "Davante Adams",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Houston Texans",
+                        "answer": "DeAndre Hopkins",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Indianapolis Colts",
+                        "answer": "TY Hilton",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Jacksonville Jaguars",
+                        "answer": "Allen Robinson",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Kansas City Chiefs",
+                        "answer": "Travis Kelce",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Las Vegas Raiders",
+                        "answer": "Darren Waller",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Los Angeles Chargers",
+                        "answer": "Keenan Allen",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Los Angeles Rams",
+                        "answer": "Cooper Kupp",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Miami Dolphins",
+                        "answer": "Jaylen Waddle",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Minnesota Vikings",
+                        "answer": "Justin Jefferson",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "New England Patriots",
+                        "answer": "Julian Edelman",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "New Orleans Saints",
+                        "answer": "Michael Thomas",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "New York Giants",
+                        "answer": "Darius Slayton",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "New York Jets",
+                        "answer": "Garrett Wilson",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Philadelphia Eagles",
+                        "answer": "Zach Ertz",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Pittsburgh Steelers",
+                        "answer": "Antonio Brown",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "San Francisco 49ers",
+                        "answer": "George Kittle",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Seattle Seahawks",
+                        "answer": "Tyler Lockett",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Tampa Bay Buccaneers",
+                        "answer": "Mike Evans",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Tennessee Titans",
+                        "answer": "AJ Brown",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Washington Commanders",
+                        "answer": "Terry McLaurin",
+                        "aliases": []
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "1f934af6-a68a-44d4-81e6-69f6ed96d3e4",
+        "title": "PQLCS Game 6",
+        "mode": "hint_board",
+        "recommended_players": 2,
+        "sections": [
+            {
+                "name": "Custom Hints",
+                "items": [
+                    {
+                        "hint": "Passing #1",
+                        "answer": "Drew Brees",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Passing #2",
+                        "answer": "Matt Ryan",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Passing #3",
+                        "answer": "Phillip Rivers",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Passing #4",
+                        "answer": "Tom Brady",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Passing #5",
+                        "answer": "Matthew Stafford",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Recieving #1",
+                        "answer": "Julio Jones",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Recieving #2",
+                        "answer": "Antonio Brown",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Recieving #3",
+                        "answer": "Larry Fitzgerald",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Recieving #4",
+                        "answer": "Demaryius Thomas",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Recieving #5",
+                        "answer": "AJ Green",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Rushing #1",
+                        "answer": "LeSean McCoy",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Rushing #2",
+                        "answer": "Frank Gore",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Rushing #3",
+                        "answer": "Adrian Peterson",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Rushing #4",
+                        "answer": "Marshawn Lynch",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Rushing #5",
+                        "answer": "Matt Forte",
+                        "aliases": []
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "723291aa-7136-4f25-b59a-f07fffcb3c42",
+        "title": "PQLCS Game 7",
+        "mode": "ranked_list",
+        "recommended_players": 2,
+        "answers": [
+            "LaDanian Tomlinson",
+            "Randy Moss",
+            "Derrick Henry",
+            "Adrian Peterson",
+            "Terrell Owens",
+            "Larry Fitzgerald",
+            "Davante Adams",
+            "Antonio Gates",
+            "Shaun Alexander",
+            "Mike Evans",
+            "Frank Gore",
+            "Christian McCaffrey",
+            "Tyreek Hill",
+            "Tony Gonzalez",
+            "Marvin Harrison",
+            "Marshawn Lynch",
+            "Rob Gronkowski",
+            "Jimmy Graham",
+            "LeSean McCoy",
+            "Steve Smith Sr",
+            "Ezekiel Elliot",
+            "Antonio Brown",
+            "Alvin Kamara",
+            "DeAndre Hopkins",
+            "Travis Kelce"
+        ]
+    },
+    {
+        "id": "33d8f0f8-a275-4c15-8e33-0841d256e075",
+        "title": "QB/WR/RB Top 5 Picks Last 10 Years",
+        "mode": "hint_board",
+        "recommended_players": 2,
+        "sections": [
+            {
+                "name": "NFL Teams",
+                "items": [
+                    {
+                        "hint": "Chicago Bears",
+                        "answer": "Mitchell Trubisky",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Jacksonville Jaguars",
+                        "answer": "Leonard Fournette",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Tennessee Titans",
+                        "answer": "Corey Davis",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Cleveland Browns",
+                        "answer": "Baker Mayfield",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "New York Giants",
+                        "answer": "Saquon Barkley",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "New York Jets",
+                        "answer": "Sam Darnold",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Arizona Cardinals",
+                        "answer": "Kyler Murray",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Cincinnati Bengals",
+                        "answer": "Joe Burrow",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Miami Dolphins",
+                        "answer": "Tua Tagovailoa",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Jacksonville Jaguars",
+                        "answer": "Trevor Lawrence",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "New York Jets",
+                        "answer": "Zach Wilson",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "San Francisco 49ers",
+                        "answer": "Trey Lance",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Atlanta Falcons",
+                        "answer": "Kyle Pitts",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Cincinnati Bengals",
+                        "answer": "Jamarr Chase",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Carolina Panthers",
+                        "answer": "Bryce Young",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Houston Texans",
+                        "answer": "CJ Stroud",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Indianapolis Colts",
+                        "answer": "Anthony Richardson",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Chicago Bears",
+                        "answer": "Caleb Williams",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Washington Commanders",
+                        "answer": "Jayden Daniels",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "New England Patriots",
+                        "answer": "Drake Maye",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Arizona Cardinals",
+                        "answer": "Marvin Harrison Jr",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Tennessee Titans",
+                        "answer": "Cam Ward",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Las Vegas Raiders",
+                        "answer": "Fernando Mendoza",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Arizona Cardinals",
+                        "answer": "Jeremiah Love",
+                        "aliases": []
+                    },
+                    {
+                        "hint": "Tennessee Titans",
+                        "answer": "Carnell Tate",
+                        "aliases": []
+                    }
+                ]
+            }
+        ]
+    }
+]
